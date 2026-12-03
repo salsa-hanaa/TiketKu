@@ -2,6 +2,8 @@
 
 Aplikasi web pemesanan dan pengelolaan tiket acara berbasis **CodeIgniter 4**, **PHP 8.2+**, **MySQL/MariaDB**, dan **Bootstrap 5**, dibangun sesuai *PRD TIKETIN v1.0* (cakupan MVP bagian 15.1).
 
+Link Youtube Demonstrasi: https://youtu.be/lMBqbSR7R0Q
+
 ## Tampilan User
 <img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/1e5a9559-4228-4b2f-95d0-50de1ea871b2" />
 <img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/39571e4c-4a2f-42b2-8117-adcd6dc1ad5a" />
