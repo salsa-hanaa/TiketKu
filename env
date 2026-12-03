@@ -1,0 +1,53 @@
+#--------------------------------------------------------------------
+# TIKETIN - Environment Configuration
+# Salin file ini menjadi ".env" lalu sesuaikan nilainya.
+# File .env berisi rahasia dan TIDAK boleh masuk version control.
+#--------------------------------------------------------------------
+
+CI_ENVIRONMENT = development
+
+app.baseURL = 'http://localhost:8080/'
+# app.forceGlobalSecureRequests = true   # aktifkan di production (HTTPS)
+
+#--------------------------------------------------------------------
+# DATABASE (MySQL 8 / MariaDB)
+#--------------------------------------------------------------------
+database.default.hostname = localhost
+database.default.database = tiketin
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 3306
+database.default.charset = utf8mb4
+database.default.DBCollat = utf8mb4_unicode_ci
+
+#--------------------------------------------------------------------
+# ENCRYPTION (generate dengan: php spark key:generate)
+#--------------------------------------------------------------------
+# encryption.key =
+
+#--------------------------------------------------------------------
+# TIKETIN SETTINGS
+#--------------------------------------------------------------------
+tiketin.appName = 'TIKETIN'
+tiketin.adminFee = 5000
+tiketin.paymentTimeoutMinutes = 15
+tiketin.requireEventApproval = true
+tiketin.mailFrom = 'no-reply@tiketin.test'
+
+# Payment gateway: 'sandbox' (simulasi bawaan) atau isi driver lain
+tiketin.paymentGateway = 'sandbox'
+# Secret untuk verifikasi signature webhook (HMAC-SHA256). WAJIB diganti!
+tiketin.webhookSecret = 'ganti-dengan-secret-panjang-acak'
+
+#--------------------------------------------------------------------
+# EMAIL (opsional, untuk kirim e-ticket & reset password)
+#--------------------------------------------------------------------
+# email.protocol = smtp
+# email.SMTPHost = smtp.gmail.com
+# email.SMTPUser = akun@gmail.com
+# email.SMTPPass = app-password
+# email.SMTPPort = 587
+# email.SMTPCrypto = tls
+# email.mailType = html
