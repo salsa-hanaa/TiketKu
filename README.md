@@ -2,6 +2,22 @@
 
 Aplikasi web pemesanan dan pengelolaan tiket acara berbasis **CodeIgniter 4**, **PHP 8.2+**, **MySQL/MariaDB**, dan **Bootstrap 5**, dibangun sesuai *PRD TIKETIN v1.0* (cakupan MVP bagian 15.1).
 
+## Tampilan User
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/1e5a9559-4228-4b2f-95d0-50de1ea871b2" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/39571e4c-4a2f-42b2-8117-adcd6dc1ad5a" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/25c07044-4bfc-46da-bea6-a0999bec3722" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/2964a6b3-4b72-4e46-9b4d-226138d6e4f4" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/18cd2c8c-0bec-421e-b57f-9fffa775ebeb" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/5ec9626a-ca87-40ca-baf8-31c571588e76" />
+
+## Tampilan Admin
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/f0d6fd2f-fa06-4644-8c94-8bd4e6bbea83" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/d680f261-572b-4603-8da8-25285a7a239f" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/7e019dc9-fdd2-4c22-9317-fe3e0c1a1517" />
+<img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/664e8d26-306a-42d2-b092-22856c46dbf5" />
+
+
+
 ---
 
 ## 1. Fitur
