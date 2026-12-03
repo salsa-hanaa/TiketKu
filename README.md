@@ -1,6 +1,6 @@
 # TIKETKU — Online Ticket Booking & Management System
 
-Aplikasi web pemesanan dan pengelolaan tiket acara berbasis **CodeIgniter 4**, **PHP 8.2+**, **MySQL/MariaDB**, dan **Bootstrap 5**, dibangun sesuai *PRD TIKETIN v1.0* (cakupan MVP bagian 15.1).
+Aplikasi web pemesanan dan pengelolaan tiket acara berbasis **CodeIgniter 4**, **PHP 8.2+**, **MySQL/MariaDB**, dan **Bootstrap 5**, dibangun sesuai *PRD TIKETIN v1.0* (cakupan MVP bagian 15.1).  
 Nama: Salsabila Hana Adniah  
 NRP: 5025251191  
 Kelas: PBKK C  
