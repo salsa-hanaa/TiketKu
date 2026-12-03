@@ -5,10 +5,15 @@ Nama: Salsabila Hana Adniah
 NRP: 5025251191  
 Kelas: PBKK C  
 
-## Demo
-[![Video Demonstrasi](https://img.youtube.com/vi/lMBqbSR7R0Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=lMBqbSR7R0Q)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=lMBqbSR7R0Q">
+    <img src="https://img.youtube.com/vi/lMBqbSR7R0Q/maxresdefault.jpg" width="600" alt="Video Demonstrasi">
+  </a>
+  <br>
+  <em>Klik gambar di atas untuk menonton video demonstrasi di <a href="https://www.youtube.com/watch?v=lMBqbSR7R0Q">YouTube</a>.</em>
+</p>
 
-*Klik gambar di atas untuk menonton video demonstrasi di YouTube.*
+----------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Tampilan User
 <img width="1814" height="957" alt="image" src="https://github.com/user-attachments/assets/1e5a9559-4228-4b2f-95d0-50de1ea871b2" />
